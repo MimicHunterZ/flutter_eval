@@ -1,0 +1,21 @@
+name: flutter_eval
+description: Zero-SDK Dart/Flutter runtime expression evaluator via Dart VM Service and DTD, exposed as both a minimal MCP server and a CLI.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  args: ^2.7.0
+  dart_mcp: ^0.5.2
+  dtd: ^4.0.0
+  vm_service: ^15.4.0
+
+dev_dependencies:
+  lints: ^6.1.0
+  stream_channel: ^2.1.0
+  test: ^1.30.0
+
+executables:
+  flutter_eval: flutter_eval
